@@ -1,4 +1,4 @@
-nombre = input("Escribe tu nombre: ")
+nombre = input("Introduce tu nombre: ")
 colores = ["rojo", "verde", "azul", "amarillo"]
 print(f"Hola {nombre}, colores disponibles:", colores)
 eleccion = input("Elige un color: ")
