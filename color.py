@@ -1,7 +1,8 @@
+nombre = input("Introduce tu nombre: ")
 colores = ["rojo", "verde", "azul", "amarillo"]
-print("Colores disponibles:", colores)
+print(f"Hola {nombre}, colores disponibles:", colores)
 eleccion = input("Elige un color: ")
 if eleccion in colores:
-    print("Elegiste:", eleccion)
+    print(f"{nombre}, elegiste: {eleccion}")
 else:
-    print("Color no válido")
+    print("Color no valido")
